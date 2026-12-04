@@ -1,0 +1,14 @@
+{
+  "version": "0.1",
+  "status": "provisional",
+  "enabled": false,
+  "language": "zh",
+  "mode": "personal",
+  "samples": [],
+  "sentence_length": {"soft_min": null, "soft_max": null},
+  "connectors": [],
+  "qualitative_rules": [],
+  "expressions": [],
+  "section_overrides": {},
+  "change_log": []
+}
