@@ -69,6 +69,37 @@ ANR 围绕这些问题组织工作：先理解已有研究，再诊断问题、�
 
 随后在支持 Skill 的 Codex 会话中选择或请求使用 `academic-narrative-reconstruction`。具体入口和加载方式取决于客户端版本。
 
+### Claude Code
+
+先安装并登录 [Claude Code](https://code.claude.com/docs/en/overview)，再下载本仓库，将完整的 `academic-narrative-reconstruction` 文件夹复制到以下位置之一：
+
+- 个人使用：`~/.claude/skills/academic-narrative-reconstruction/`
+- 当前论文项目：`项目目录/.claude/skills/academic-narrative-reconstruction/`
+
+例如，在 macOS、Linux 或 Git Bash 中，从本仓库根目录运行以下命令，安装到个人技能目录：
+
+```bash
+mkdir -p ~/.claude/skills
+cp -R academic-narrative-reconstruction ~/.claude/skills/
+```
+
+Windows PowerShell 用户可在本仓库根目录运行：
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME/.claude/skills" | Out-Null
+Copy-Item -Recurse academic-narrative-reconstruction "$HOME/.claude/skills/"
+```
+
+请确保复制后的路径中直接包含 `SKILL.md`，并保留 `references/`、`assets/` 和 `scripts/`。如果目标目录已存在旧版，请先检查内容，避免意外覆盖个人修改。
+
+在论文项目目录启动 Claude Code，输入 `/academic-narrative-reconstruction`，并附上论文材料和任务要求；也可以直接描述任务，让 Claude 按需选择技能。例如：
+
+```text
+/academic-narrative-reconstruction 请诊断这篇论文的研究定位与论证逻辑，先列出问题，不要直接重写全文。
+```
+
+详见 [Claude Code Skills 官方文档](https://code.claude.com/docs/en/skills)。
+
 ### WorkBuddy 与其他客户端
 
 在支持导入本地 Skill 的客户端中，选择 `academic-narrative-reconstruction` 文件夹或包含该文件夹的 ZIP 包。不同客户端对导入方式、文件访问和脚本执行的支持可能不同，请以客户端提示为准。
